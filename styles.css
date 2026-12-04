@@ -195,12 +195,14 @@ body.rtl .brand {
 }
 
 .header-controls {
-  display: none;
+  display: flex;
+  align-items: center;
   gap: 10px;
 }
 
 .navigation {
-  gap: 26px;
+  margin-inline-start: auto;
+  gap: 24px;
   color: #3e5573;
   font-size: 13.5px;
   font-weight: 600;
@@ -2481,14 +2483,6 @@ body.rtl .summary-kicker {
 
   .kpi-grid {
     grid-template-columns: repeat(2, 1fr);
-  }
-
-  .header-controls {
-    display: flex;
-  }
-
-  .desktop-lang {
-    display: none;
   }
 
   .menu-toggle {
